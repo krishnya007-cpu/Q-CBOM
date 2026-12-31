@@ -1,0 +1,22 @@
+# Q-CBOM Backend Requirements (Python 3.10+)
+
+fastapi>=0.115.0
+
+uvicorn[standard]>=0.30.0
+
+pydantic>=2.7.0
+
+python-multipart>=0.0.9
+
+cryptography>=44.0.0
+
+certifi>=2024.8.30
+
+reportlab>=4.2.0
+
+
+
+# Optional: live post-quantum demo code in demo_target/
+
+# liboqs-python>=0.10.0
+

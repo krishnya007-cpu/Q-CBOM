@@ -1,0 +1,5 @@
+# Python dependencies for Q-CBOM Phase 1 demo
+requests==2.32.3
+cryptography==44.0.0
+pycrypto==2.6.1
+liboqs-python==0.10.0
